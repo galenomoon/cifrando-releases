@@ -23,5 +23,5 @@ jobs:
           gh release create "build-${build}" cifrando.apk icon.png \
             --target main \
             --title "Cifrando 1.0.${build}" \
-            --notes "Instale baixando cifrando.apk no celular Android." \
+            --notes "Instale baixando cifrando.apk no celular Android. Outras plataformas e novidades: https://cifrando.vercel.app/baixar" \
             --latest
